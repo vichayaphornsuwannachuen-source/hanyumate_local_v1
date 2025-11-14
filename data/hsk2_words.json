@@ -1,0 +1,1352 @@
+[
+  {
+    "id": 1,
+    "hanzi": "白",
+    "pinyin": "bái",
+    "th": "สีขาว",
+    "en": "white",
+    "choices": ["hundred", "white", "hotel", "black"],
+    "answer": "white"
+  },
+  {
+    "id": 2,
+    "hanzi": "百",
+    "pinyin": "bǎi",
+    "th": "ร้อย",
+    "en": "hundred",
+    "choices": ["long", "help", "hundred", "hotel"],
+    "answer": "hundred"
+  },
+  {
+    "id": 3,
+    "hanzi": "帮助",
+    "pinyin": "bāngzhù",
+    "th": "ช่วย",
+    "en": "help",
+    "choices": ["help", "newspaper", "compare/than", "long"],
+    "answer": "help"
+  },
+  {
+    "id": 4,
+    "hanzi": "报纸",
+    "pinyin": "bàozhǐ",
+    "th": "หนังสือพิมพ์",
+    "en": "newspaper",
+    "choices": ["newspaper", "hotel", "white", "room"],
+    "answer": "newspaper"
+  },
+  {
+    "id": 5,
+    "hanzi": "比",
+    "pinyin": "bǐ",
+    "th": "กว่า",
+    "en": "compare/than",
+    "choices": ["compare/than", "wrong", "bus", "very/very much"],
+    "answer": "compare/than"
+  },
+  {
+    "id": 6,
+    "hanzi": "别",
+    "pinyin": "bié",
+    "th": "อย่า",
+    "en": "don't",
+    "choices": ["don't", "help", "hotel", "first"],
+    "answer": "don't"
+  },
+  {
+    "id": 7,
+    "hanzi": "宾馆",
+    "pinyin": "bīnguǎn",
+    "th": "โรงแรม",
+    "en": "hotel",
+    "choices": ["hotel", "room", "airport", "bus"],
+    "answer": "hotel"
+  },
+  {
+    "id": 8,
+    "hanzi": "长",
+    "pinyin": "cháng",
+    "th": "ยาว",
+    "en": "long",
+    "choices": ["long", "road", "tall/high", "white"],
+    "answer": "long"
+  },
+  {
+    "id": 9,
+    "hanzi": "唱歌",
+    "pinyin": "chànggē",
+    "th": "ร้องเพลง",
+    "en": "sing",
+    "choices": ["dance", "sing", "run (jog)", "wash"],
+    "answer": "sing"
+  },
+  {
+    "id": 10,
+    "hanzi": "出",
+    "pinyin": "chū",
+    "th": "ออก",
+    "en": "go out",
+    "choices": ["go out", "enter", "walk", "look for"],
+    "answer": "go out"
+  },
+  {
+    "id": 11,
+    "hanzi": "穿",
+    "pinyin": "chuān",
+    "th": "สวมใส่",
+    "en": "wear",
+    "choices": ["wear", "wash", "sell", "rest"],
+    "answer": "wear"
+  },
+  {
+    "id": 12,
+    "hanzi": "次",
+    "pinyin": "cì",
+    "th": "ครั้ง",
+    "en": "time (measure word)",
+    "choices": ["time (measure word)", "question/item", "lesson", "hour"],
+    "answer": "time (measure word)"
+  },
+  {
+    "id": 13,
+    "hanzi": "从",
+    "pinyin": "cóng",
+    "th": "จาก",
+    "en": "from",
+    "choices": ["from", "to go to work", "beside", "again"],
+    "answer": "from"
+  },
+  {
+    "id": 14,
+    "hanzi": "错",
+    "pinyin": "cuò",
+    "th": "ผิด",
+    "en": "wrong",
+    "choices": ["really", "right/correct", "wrong", "most"],
+    "answer": "wrong"
+  },
+  {
+    "id": 15,
+    "hanzi": "打篮球",
+    "pinyin": "dǎ lánqiú",
+    "th": "เล่นบาสเกตบอล",
+    "en": "play basketball",
+    "choices": ["play", "play basketball", "travel", "swim"],
+    "answer": "play basketball"
+  },
+  {
+    "id": 16,
+    "hanzi": "大家",
+    "pinyin": "dàjiā",
+    "th": "ทุกคน",
+    "en": "everyone",
+    "choices": ["everyone", "child", "man", "woman"],
+    "answer": "everyone"
+  },
+  {
+    "id": 17,
+    "hanzi": "到",
+    "pinyin": "dào",
+    "th": "ถึง",
+    "en": "arrive",
+    "choices": ["arrive", "go out", "enter", "walk"],
+    "answer": "arrive"
+  },
+  {
+    "id": 18,
+    "hanzi": "得",
+    "pinyin": "de",
+    "th": "อย่าง (คำช่วยแสดงระดับ)",
+    "en": "degree particle",
+    "choices": ["degree particle", "experiential particle", "progressive particle", "question/item"],
+    "answer": "degree particle"
+  },
+  {
+    "id": 19,
+    "hanzi": "等",
+    "pinyin": "děng",
+    "th": "รอ",
+    "en": "wait",
+    "choices": ["ask", "wait", "walk", "sell"],
+    "answer": "wait"
+  },
+  {
+    "id": 20,
+    "hanzi": "弟弟",
+    "pinyin": "dìdi",
+    "th": "น้องชาย",
+    "en": "younger brother",
+    "choices": [ "older brother", "younger brother","younger sister", "older sister"],
+    "answer": "younger brother"
+  },
+  {
+    "id": 21,
+    "hanzi": "第一",
+    "pinyin": "dì yī",
+    "th": "อันดับหนึ่ง",
+    "en": "first",
+    "choices": ["most", "again", "first", "hundred"],
+    "answer": "first"
+  },
+  {
+    "id": 22,
+    "hanzi": "懂",
+    "pinyin": "dǒng",
+    "th": "เข้าใจ",
+    "en": "understand",
+    "choices": ["know", "understand", "hope", "ask"],
+    "answer": "understand"
+  },
+  {
+    "id": 23,
+    "hanzi": "对",
+    "pinyin": "duì",
+    "th": "ถูก/right",
+    "en": "right/correct",
+    "choices": ["wrong",  "really","right/correct", "most"],
+    "answer": "right/correct"
+  },
+  {
+    "id": 24,
+    "hanzi": "房间",
+    "pinyin": "fángjiān",
+    "th": "ห้อง",
+    "en": "room",
+    "choices": [ "hotel", "company", "watch","room"],
+    "answer": "room"
+  },
+  {
+    "id": 25,
+    "hanzi": "非常",
+    "pinyin": "fēicháng",
+    "th": "มากๆ",
+    "en": "very/very much",
+    "choices": ["very/very much", "happy", "busy", "tired"],
+    "answer": "very/very much"
+  },
+  {
+    "id": 26,
+    "hanzi": "服务员",
+    "pinyin": "fúwùyuán",
+    "th": "พนักงานบริการ",
+    "en": "waiter/waitress",
+    "choices": [ "teacher", "doctor","waiter/waitress", "man"],
+    "answer": "waiter/waitress"
+  },
+  {
+    "id": 27,
+    "hanzi": "高",
+    "pinyin": "gāo",
+    "th": "สูง",
+    "en": "tall/high",
+    "choices": ["tall/high","short",  "fast", "slow"],
+    "answer": "tall/high"
+  },
+  {
+    "id": 28,
+    "hanzi": "告诉",
+    "pinyin": "gàosu",
+    "th": "บอก",
+    "en": "tell",
+    "choices": ["ask",  "answer (v.)", "hope","tell"],
+    "answer": "tell"
+  },
+  {
+    "id": 29,
+    "hanzi": "哥哥",
+    "pinyin": "gēge",
+    "th": "พี่ชาย",
+    "en": "older brother",
+    "choices": [ "younger brother", "husband","older brother", "man"],
+    "answer": "older brother"
+  },
+  {
+    "id": 30,
+    "hanzi": "给",
+    "pinyin": "gěi",
+    "th": "ให้",
+    "en": "give",
+    "choices": ["give", "sell", "buy", "finish"],
+    "answer": "give"
+  },
+  {
+    "id": 31,
+    "hanzi": "公共汽车",
+    "pinyin": "gōnggòng qìchē",
+    "th": "รถเมล์",
+    "en": "bus",
+    "choices": [ "car", "road","bus", "airport"],
+    "answer": "bus"
+  },
+  {
+    "id": 32,
+    "hanzi": "公司",
+    "pinyin": "gōngsī",
+    "th": "บริษัท",
+    "en": "company",
+    "choices": [ "room", "school", "hospital","company"],
+    "answer": "company"
+  },
+  {
+    "id": 33,
+    "hanzi": "贵",
+    "pinyin": "guì",
+    "th": "แพง",
+    "en": "expensive",
+    "choices": ["cheap", "expensive", "delicious", "tired"],
+    "answer": "expensive"
+  },
+  {
+    "id": 34,
+    "hanzi": "过",
+    "pinyin": "guo",
+    "th": "เคย (คำช่วยบอกประสบการณ์)",
+    "en": "experiential particle",
+    "choices": [ "degree particle", "progressive particle","experiential particle", "time"],
+    "answer": "experiential particle"
+  },
+  {
+    "id": 35,
+    "hanzi": "孩子",
+    "pinyin": "háizi",
+    "th": "เด็ก",
+    "en": "child",
+    "choices": [ "man", "woman", "husband","child"],
+    "answer": "child"
+  },
+  {
+    "id": 36,
+    "hanzi": "还",
+    "pinyin": "hái",
+    "th": "ยัง/อีก",
+    "en": "still/also",
+    "choices": ["already", "still/also", "again", "because"],
+    "answer": "still/also"
+  },
+  {
+    "id": 37,
+    "hanzi": "好吃",
+    "pinyin": "hǎochī",
+    "th": "อร่อย",
+    "en": "delicious",
+    "choices": [ "cheap", "hot", "delicious","cold"],
+    "answer": "delicious"
+  },
+  {
+    "id": 38,
+    "hanzi": "黑",
+    "pinyin": "hēi",
+    "th": "สีดำ",
+    "en": "black",
+    "choices": ["white", "red", "black", "color"],
+    "answer": "black"
+  },
+  {
+    "id": 39,
+    "hanzi": "红",
+    "pinyin": "hóng",
+    "th": "สีแดง",
+    "en": "red",
+    "choices": ["red","black",  "white", "color"],
+    "answer": "red"
+  },
+  {
+    "id": 40,
+    "hanzi": "欢迎",
+    "pinyin": "huānyíng",
+    "th": "ยินดีต้อนรับ",
+    "en": "welcome",
+    "choices": [ "hope", "thank you","welcome", "goodbye"],
+    "answer": "welcome"
+  },
+  {
+    "id": 41,
+    "hanzi": "回答",
+    "pinyin": "huídá",
+    "th": "ตอบ",
+    "en": "answer (v.)",
+    "choices": ["answer (v.)", "ask", "give", "walk"],
+    "answer": "answer (v.)"
+  },
+  {
+    "id": 42,
+    "hanzi": "机场",
+    "pinyin": "jīchǎng",
+    "th": "สนามบิน",
+    "en": "airport",
+    "choices": ["bus","airport",  "road", "school"],
+    "answer": "airport"
+  },
+  {
+    "id": 43,
+    "hanzi": "鸡蛋",
+    "pinyin": "jīdàn",
+    "th": "ไข่",
+    "en": "egg",
+    "choices": [ "milk", "snow", "egg","fish"],
+    "answer": "egg"
+  },
+  {
+    "id": 44,
+    "hanzi": "件",
+    "pinyin": "jiàn",
+    "th": "ชิ้น (ลน. เสื้อผ้า)",
+    "en": "measure word (clothes)",
+    "choices": ["measure word (clothes)", "measure word (books)", "ticket", "color"],
+    "answer": "measure word (clothes)"
+  },
+  {
+    "id": 45,
+    "hanzi": "教",
+    "pinyin": "jiāo",
+    "th": "สอน",
+    "en": "teach",
+    "choices": ["learn","teach",  "rest", "prepare"],
+    "answer": "teach"
+  },
+  {
+    "id": 46,
+    "hanzi": "姐姐",
+    "pinyin": "jiějie",
+    "th": "พี่สาว",
+    "en": "older sister",
+    "choices": [ "younger sister", "older brother","older sister", "wife"],
+    "answer": "older sister"
+  },
+  {
+    "id": 47,
+    "hanzi": "介绍",
+    "pinyin": "jièshào",
+    "th": "แนะนำ",
+    "en": "introduce",
+    "choices": [ "tell", "introduce","ask", "sell"],
+    "answer": "introduce"
+  },
+  {
+    "id": 48,
+    "hanzi": "进",
+    "pinyin": "jìn",
+    "th": "เข้า",
+    "en": "enter",
+    "choices": [ "go out","enter", "walk", "finish"],
+    "answer": "enter"
+  },
+  {
+    "id": 49,
+    "hanzi": "近",
+    "pinyin": "jìn",
+    "th": "ใกล้",
+    "en": "near",
+    "choices": [ "far", "left side","near", "right side"],
+    "answer": "near"
+  },
+  {
+    "id": 50,
+    "hanzi": "就",
+    "pinyin": "jiù",
+    "th": "ก็/ทันที",
+    "en": "then/just",
+    "choices": [ "again", "already", "because","then/just"],
+    "answer": "then/just"
+  },
+  {
+    "id": 51,
+    "hanzi": "觉得",
+    "pinyin": "juéde",
+    "th": "รู้สึก",
+    "en": "feel",
+    "choices": [ "think","feel", "hope", "run (jog)"],
+    "answer": "feel"
+  },
+  {
+    "id": 52,
+    "hanzi": "咖啡",
+    "pinyin": "kāfēi",
+    "th": "กาแฟ",
+    "en": "coffee",
+    "choices": [ "milk", "water","coffee", "tea"],
+    "answer": "coffee"
+  },
+  {
+    "id": 53,
+    "hanzi": "开始",
+    "pinyin": "kāishǐ",
+    "th": "เริ่ม",
+    "en": "start",
+    "choices": ["finish","start",  "buy", "give"],
+    "answer": "start"
+  },
+  {
+    "id": 54,
+    "hanzi": "考试",
+    "pinyin": "kǎoshì",
+    "th": "สอบ",
+    "en": "exam/test",
+    "choices": [ "lesson", "question/problem", "exam/test","prepare"],
+    "answer": "exam/test"
+  },
+  {
+    "id": 55,
+    "hanzi": "可能",
+    "pinyin": "kěnéng",
+    "th": "อาจจะ",
+    "en": "maybe / possible",
+    "choices": ["maybe / possible", "can/may", "must", "should"],
+    "answer": "maybe / possible"
+  },
+  {
+    "id": 56,
+    "hanzi": "可以",
+    "pinyin": "kěyǐ",
+    "th": "สามารถ/ได้",
+    "en": "can/may",
+    "choices": [ "maybe / possible","can/may", "should", "already"],
+    "answer": "can/may"
+  },
+  {
+    "id": 57,
+    "hanzi": "课",
+    "pinyin": "kè",
+    "th": "บทเรียน",
+    "en": "lesson",
+    "choices": [ "exam/test", "homework","lesson", "question/item"],
+    "answer": "lesson"
+  },
+  {
+    "id": 58,
+    "hanzi": "快",
+    "pinyin": "kuài",
+    "th": "เร็ว",
+    "en": "fast",
+    "choices": ["slow", "tired", "busy","fast"],
+    "answer": "fast"
+  },
+  {
+    "id": 59,
+    "hanzi": "快乐",
+    "pinyin": "kuàilè",
+    "th": "มีความสุข",
+    "en": "happy",
+    "choices": ["happy", "tired", "busy", "really"],
+    "answer": "happy"
+  },
+  {
+    "id": 60,
+    "hanzi": "累",
+    "pinyin": "lèi",
+    "th": "เหนื่อย",
+    "en": "tired",
+    "choices": [ "happy", "tired","fast", "already"],
+    "answer": "tired"
+  },
+  {
+    "id": 61,
+    "hanzi": "离",
+    "pinyin": "lí",
+    "th": "ห่างจาก",
+    "en": "away from",
+    "choices": [ "near", "far","away from", "beside"],
+    "answer": "away from"
+  },
+  {
+    "id": 62,
+    "hanzi": "两",
+    "pinyin": "liǎng",
+    "th": "สอง (ใช้กับลน.)",
+    "en": "two (with measure words)",
+    "choices": ["two (with measure words)", "two", "second", "pair"],
+    "answer": "two (with measure words)"
+  },
+  {
+    "id": 63,
+    "hanzi": "零",
+    "pinyin": "líng",
+    "th": "ศูนย์",
+    "en": "zero",
+    "choices": ["zero", "one", "ten", "hundred"],
+    "answer": "zero"
+  },
+  {
+    "id": 64,
+    "hanzi": "路",
+    "pinyin": "lù",
+    "th": "ถนน",
+    "en": "road",
+    "choices": [ "bridge","road", "bus", "airport"],
+    "answer": "road"
+  },
+  {
+    "id": 65,
+    "hanzi": "旅游",
+    "pinyin": "lǚyóu",
+    "th": "ท่องเที่ยว",
+    "en": "travel",
+    "choices": [ "run (jog)", "travel","swim", "walk"],
+    "answer": "travel"
+  },
+  {
+    "id": 66,
+    "hanzi": "卖",
+    "pinyin": "mài",
+    "th": "ขาย",
+    "en": "sell",
+    "choices": [ "buy", "sell","give", "finish"],
+    "answer": "sell"
+  },
+  {
+    "id": 67,
+    "hanzi": "慢",
+    "pinyin": "màn",
+    "th": "ช้า",
+    "en": "slow",
+    "choices": [ "fast", "tired", "slow","rest"],
+    "answer": "slow"
+  },
+  {
+    "id": 68,
+    "hanzi": "忙",
+    "pinyin": "máng",
+    "th": "ยุ่ง",
+    "en": "busy",
+    "choices": ["busy", "tired", "happy", "slow"],
+    "answer": "busy"
+  },
+  {
+    "id": 69,
+    "hanzi": "每",
+    "pinyin": "měi",
+    "th": "ทุกๆ",
+    "en": "every",
+    "choices": [ "again", "already", "most","every"],
+    "answer": "every"
+  },
+  {
+    "id": 70,
+    "hanzi": "妹妹",
+    "pinyin": "mèimei",
+    "th": "น้องสาว",
+    "en": "younger sister",
+    "choices": [ "older sister","younger sister", "daughter", "woman"],
+    "answer": "younger sister"
+  },
+  {
+    "id": 71,
+    "hanzi": "门",
+    "pinyin": "mén",
+    "th": "ประตู",
+    "en": "door",
+    "choices": [ "window", "room", "door","road"],
+    "answer": "door"
+  },
+  {
+    "id": 72,
+    "hanzi": "男人",
+    "pinyin": "nánrén",
+    "th": "ผู้ชาย",
+    "en": "man",
+    "choices": [ "woman","man", "child", "husband"],
+    "answer": "man"
+  },
+  {
+    "id": 73,
+    "hanzi": "您",
+    "pinyin": "nín",
+    "th": "คุณ (สุภาพ)",
+    "en": "you (polite)",
+    "choices": ["you (polite)", "you", "he", "she"],
+    "answer": "you (polite)"
+  },
+  {
+    "id": 74,
+    "hanzi": "牛奶",
+    "pinyin": "niúnǎi",
+    "th": "นม",
+    "en": "milk",
+    "choices": ["coffee", "tea", "water","milk"],
+    "answer": "milk"
+  },
+  {
+    "id": 75,
+    "hanzi": "女",
+    "pinyin": "nǚ",
+    "th": "ผู้หญิง",
+    "en": "woman",
+    "choices": ["woman", "man", "child", "wife"],
+    "answer": "woman"
+  },
+  {
+    "id": 76,
+    "hanzi": "旁边",
+    "pinyin": "pángbiān",
+    "th": "ข้างๆ",
+    "en": "beside",
+    "choices": [ "near", "far","beside", "left side"],
+    "answer": "beside"
+  },
+  {
+    "id": 77,
+    "hanzi": "跑步",
+    "pinyin": "pǎobù",
+    "th": "วิ่ง",
+    "en": "run (jog)",
+    "choices": ["run (jog)", "walk", "swim", "travel"],
+    "answer": "run (jog)"
+  },
+  {
+    "id": 78,
+    "hanzi": "便宜",
+    "pinyin": "piányi",
+    "th": "ถูก",
+    "en": "cheap",
+    "choices": ["expensive", "cheap", "big", "small"],
+    "answer": "cheap"
+  },
+  {
+    "id": 79,
+    "hanzi": "票",
+    "pinyin": "piào",
+    "th": "ตั๋ว",
+    "en": "ticket",
+    "choices": [ "money", "shop", "ticket","color"],
+    "answer": "ticket"
+  },
+  {
+    "id": 80,
+    "hanzi": "妻子",
+    "pinyin": "qīzi",
+    "th": "ภรรยา",
+    "en": "wife",
+    "choices": [ "woman","wife", "mother", "older sister"],
+    "answer": "wife"
+  },
+  {
+    "id": 81,
+    "hanzi": "起床",
+    "pinyin": "qǐ chuáng",
+    "th": "ตื่นนอน",
+    "en": "get up",
+    "choices": [ "sleep", "rest", "wash","get up"],
+    "answer": "get up"
+  },
+  {
+    "id": 82,
+    "hanzi": "千",
+    "pinyin": "qiān",
+    "th": "พัน",
+    "en": "thousand",
+    "choices": ["thousand", "hundred", "ten", "zero"],
+    "answer": "thousand"
+  },
+  {
+    "id": 83,
+    "hanzi": "铅笔",
+    "pinyin": "qiānbǐ",
+    "th": "ดินสอ",
+    "en": "pencil",
+    "choices": [ "pen", "ticket","pencil", "color"],
+    "answer": "pencil"
+  },
+  {
+    "id": 84,
+    "hanzi": "晴",
+    "pinyin": "qíng",
+    "th": "แจ่มใส",
+    "en": "sunny",
+    "choices": [ "cloudy","sunny", "rainy", "snowy"],
+    "answer": "sunny"
+  },
+  {
+    "id": 85,
+    "hanzi": "去年",
+    "pinyin": "qùnián",
+    "th": "ปีที่แล้ว",
+    "en": "last year",
+    "choices": ["this year", "next year", "last year", "yesterday"],
+    "answer": "last year"
+  },
+  {
+    "id": 86,
+    "hanzi": "让",
+    "pinyin": "ràng",
+    "th": "ให้ (ทำบางสิ่ง)",
+    "en": "let/allow",
+    "choices": ["let/allow", "give", "send", "ask"],
+    "answer": "let/allow"
+  },
+  {
+    "id": 87,
+    "hanzi": "日",
+    "pinyin": "rì",
+    "th": "วัน",
+    "en": "day",
+    "choices": [ "month", "year","day", "hour"],
+    "answer": "day"
+  },
+  {
+    "id": 88,
+    "hanzi": "上班",
+    "pinyin": "shàng bān",
+    "th": "ทำงาน",
+    "en": "to go to work",
+    "choices": [ "rest","to go to work", "study", "prepare"],
+    "answer": "to go to work"
+  },
+  {
+    "id": 89,
+    "hanzi": "身体",
+    "pinyin": "shēntǐ",
+    "th": "ร่างกาย",
+    "en": "body",
+    "choices": ["body", "hand", "eye", "leg"],
+    "answer": "body"
+  },
+  {
+    "id": 90,
+    "hanzi": "生病",
+    "pinyin": "shēng bìng",
+    "th": "ป่วย",
+    "en": "be sick",
+    "choices": ["rest", "be sick", "tired", "sleep"],
+    "answer": "be sick"
+  },
+  {
+    "id": 91,
+    "hanzi": "生日",
+    "pinyin": "shēngrì",
+    "th": "วันเกิด",
+    "en": "birthday",
+    "choices": [ "holiday", "yesterday", "week","birthday"],
+    "answer": "birthday"
+  },
+  {
+    "id": 92,
+    "hanzi": "时间",
+    "pinyin": "shíjiān",
+    "th": "เวลา",
+    "en": "time",
+    "choices": [ "hour", "day", "time","week"],
+    "answer": "time"
+  },
+  {
+    "id": 93,
+    "hanzi": "事情",
+    "pinyin": "shìqing",
+    "th": "เรื่อง/เรื่องราว",
+    "en": "thing/matter",
+    "choices": ["thing/matter", "question", "problem", "lesson"],
+    "answer": "thing/matter"
+  },
+  {
+    "id": 94,
+    "hanzi": "手表",
+    "pinyin": "shǒubiǎo",
+    "th": "นาฬิกาข้อมือ",
+    "en": "watch",
+    "choices": [ "phone", "watch","clock", "ticket"],
+    "answer": "watch"
+  },
+  {
+    "id": 95,
+    "hanzi": "手机",
+    "pinyin": "shǒujī",
+    "th": "โทรศัพท์มือถือ",
+    "en": "mobile phone",
+    "choices": ["watch", "computer", "camera","mobile phone"],
+    "answer": "mobile phone"
+  },
+  {
+    "id": 96,
+    "hanzi": "送",
+    "pinyin": "sòng",
+    "th": "ส่ง/ให้",
+    "en": "give/deliver",
+    "choices": ["sell", "buy", "prepare","give/deliver"],
+    "answer": "give/deliver"
+  },
+  {
+    "id": 97,
+    "hanzi": "虽然",
+    "pinyin": "suīrán",
+    "th": "แม้ว่า",
+    "en": "although",
+    "choices": [ "but", "although","because", "already"],
+    "answer": "although"
+  },
+  {
+    "id": 98,
+    "hanzi": "但是",
+    "pinyin": "dànshì",
+    "th": "แต่",
+    "en": "but",
+    "choices": [ "and", "because", "but","so"],
+    "answer": "but"
+  },
+  {
+    "id": 99,
+    "hanzi": "它",
+    "pinyin": "tā",
+    "th": "มัน",
+    "en": "it",
+    "choices": ["it", "he", "she", "they"],
+    "answer": "it"
+  },
+  {
+    "id": 100,
+    "hanzi": "题",
+    "pinyin": "tí",
+    "th": "โจทย์/คำถาม",
+    "en": "question/item",
+    "choices": ["question/item", "answer", "problem", "explanation"],
+    "answer": "question/item"
+  },
+  {
+    "id": 101,
+    "hanzi": "跳舞",
+    "pinyin": "tiàowǔ",
+    "th": "เต้นรำ",
+    "en": "dance",
+    "choices": [ "run", "walk","dance", "play"],
+    "answer": "dance"
+  },
+  {
+    "id": 102,
+    "hanzi": "外",
+    "pinyin": "wài",
+    "th": "นอก",
+    "en": "outside",
+    "choices": [ "inside","outside", "left side", "right side"],
+    "answer": "outside"
+  },
+  {
+    "id": 103,
+    "hanzi": "玩",
+    "pinyin": "wán",
+    "th": "เล่น",
+    "en": "play",
+    "choices": [ "rest", "study","play", "teach"],
+    "answer": "play"
+  },
+  {
+    "id": 104,
+    "hanzi": "完",
+    "pinyin": "wán",
+    "th": "เสร็จ",
+    "en": "finish",
+    "choices": ["start", "prepare", "try","finish"],
+    "answer": "finish"
+  },
+  {
+    "id": 105,
+    "hanzi": "晚上",
+    "pinyin": "wǎnshang",
+    "th": "ตอนเย็น/กลางคืน",
+    "en": "evening/night",
+    "choices": [ "morning", "evening/night", "afternoon", "noon"],
+    "answer": "evening/night"
+  },
+  {
+    "id": 106,
+    "hanzi": "为什么",
+    "pinyin": "wèishénme",
+    "th": "ทำไม",
+    "en": "why",
+    "choices": [ "how", "when","why", "where"],
+    "answer": "why"
+  },
+  {
+    "id": 107,
+    "hanzi": "问",
+    "pinyin": "wèn",
+    "th": "ถาม",
+    "en": "ask",
+    "choices": [ "answer","ask", "listen", "tell"],
+    "answer": "ask"
+  },
+  {
+    "id": 108,
+    "hanzi": "问题",
+    "pinyin": "wèntí",
+    "th": "คำถาม/ปัญหา",
+    "en": "question/problem",
+    "choices": [ "question/item","question/problem", "matter", "lesson"],
+    "answer": "question/problem"
+  },
+  {
+    "id": 109,
+    "hanzi": "西瓜",
+    "pinyin": "xīguā",
+    "th": "แตงโม",
+    "en": "watermelon",
+    "choices": [ "apple", "pear","watermelon", "grape"],
+    "answer": "watermelon"
+  },
+  {
+    "id": 110,
+    "hanzi": "希望",
+    "pinyin": "xīwàng",
+    "th": "หวัง",
+    "en": "hope",
+    "choices": [ "think", "hope","feel", "prepare"],
+    "answer": "hope"
+  },
+  {
+    "id": 111,
+    "hanzi": "洗",
+    "pinyin": "xǐ",
+    "th": "ล้าง",
+    "en": "wash",
+    "choices": [ "clean", "rest", "wash","finish"],
+    "answer": "wash"
+  },
+  {
+    "id": 112,
+    "hanzi": "小时",
+    "pinyin": "xiǎoshí",
+    "th": "ชั่วโมง",
+    "en": "hour",
+    "choices": [ "minute","hour", "time", "moment"],
+    "answer": "hour"
+  },
+  {
+    "id": 113,
+    "hanzi": "笑",
+    "pinyin": "xiào",
+    "th": "หัวเราะ",
+    "en": "smile/laugh",
+    "choices": [ "cry", "shout", "smile/laugh","speak"],
+    "answer": "smile/laugh"
+  },
+  {
+    "id": 114,
+    "hanzi": "新",
+    "pinyin": "xīn",
+    "th": "ใหม่",
+    "en": "new",
+    "choices": ["new", "old", "big", "small"],
+    "answer": "new"
+  },
+  {
+    "id": 115,
+    "hanzi": "姓",
+    "pinyin": "xìng",
+    "th": "แซ่",
+    "en": "surname",
+    "choices": [ "name", "surname","family", "title"],
+    "answer": "surname"
+  },
+  {
+    "id": 116,
+    "hanzi": "休息",
+    "pinyin": "xiūxi",
+    "th": "พักผ่อน",
+    "en": "rest",
+    "choices": [ "sleep", "relax","rest", "stop"],
+    "answer": "rest"
+  },
+  {
+    "id": 117,
+    "hanzi": "雪",
+    "pinyin": "xuě",
+    "th": "หิมะ",
+    "en": "snow",
+    "choices": [ "rain", "cloud","snow", "wind"],
+    "answer": "snow"
+  },
+  {
+    "id": 118,
+    "hanzi": "颜色",
+    "pinyin": "yánsè",
+    "th": "สี",
+    "en": "color",
+    "choices": ["size", "shape", "color", "taste"],
+    "answer": "color"
+  },
+  {
+    "id": 119,
+    "hanzi": "眼睛",
+    "pinyin": "yǎnjing",
+    "th": "ตา",
+    "en": "eye",
+    "choices": ["nose", "ear","eye",  "mouth"],
+    "answer": "eye"
+  },
+  {
+    "id": 120,
+    "hanzi": "羊肉",
+    "pinyin": "yángròu",
+    "th": "เนื้อแกะ",
+    "en": "mutton",
+    "choices": [ "beef","mutton", "pork", "chicken"],
+    "answer": "mutton"
+  },
+  {
+    "id": 121,
+    "hanzi": "药",
+    "pinyin": "yào",
+    "th": "ยา",
+    "en": "medicine",
+    "choices": ["water", "medicine", "snow", "milk"],
+    "answer": "medicine"
+  },
+  {
+    "id": 122,
+    "hanzi": "要",
+    "pinyin": "yào",
+    "th": "อยาก/ต้องการ",
+    "en": "want",
+    "choices": ["let", "want", "need", "ask"],
+    "answer": "want"
+  },
+  {
+    "id": 123,
+    "hanzi": "也",
+    "pinyin": "yě",
+    "th": "ก็ด้วย",
+    "en": "also",
+    "choices": ["because", "although", "also", "already"],
+    "answer": "also"
+  },
+  {
+    "id": 124,
+    "hanzi": "一起",
+    "pinyin": "yìqǐ",
+    "th": "ด้วยกัน",
+    "en": "together",
+    "choices": ["together","maybe", "already",  "alone"],
+    "answer": "together"
+  },
+  {
+    "id": 125,
+    "hanzi": "已经",
+    "pinyin": "yǐjīng",
+    "th": "แล้ว",
+    "en": "already",
+    "choices": ["still", "together", "again", "already"],
+    "answer": "already"
+  },
+  {
+    "id": 126,
+    "hanzi": "意思",
+    "pinyin": "yìsi",
+    "th": "ความหมาย",
+    "en": "meaning",
+    "choices": ["word", "question", "meaning", "matter"],
+    "answer": "meaning"
+  },
+  {
+    "id": 127,
+    "hanzi": "因为",
+    "pinyin": "yīnwèi",
+    "th": "เพราะว่า",
+    "en": "because",
+    "choices": ["because", "so", "but", "although"],
+    "answer": "because"
+  },
+  {
+    "id": 128,
+    "hanzi": "阴",
+    "pinyin": "yīn",
+    "th": "เมฆครึ้ม",
+    "en": "cloudy",
+    "choices": ["snowy", "sunny", "cloudy", "rainy"],
+    "answer": "cloudy"
+  },
+  {
+    "id": 129,
+    "hanzi": "游泳",
+    "pinyin": "yóuyǒng",
+    "th": "ว่ายน้ำ",
+    "en": "swim",
+    "choices": ["dance", "swim", "walk", "run"],
+    "answer": "swim"
+  },
+  {
+    "id": 130,
+    "hanzi": "右边",
+    "pinyin": "yòubiān",
+    "th": "ด้านขวา",
+    "en": "right side",
+    "choices": [ "front", "behind", "right side","left side"],
+    "answer": "right side"
+  },
+  {
+    "id": 131,
+    "hanzi": "鱼",
+    "pinyin": "yú",
+    "th": "ปลา",
+    "en": "fish",
+    "choices": ["mutton", "fish", "beef", "pork"],
+    "answer": "fish"
+  },
+  {
+    "id": 132,
+    "hanzi": "远",
+    "pinyin": "yuǎn",
+    "th": "ไกล",
+    "en": "far",
+    "choices": ["inside", "near", "outside", "far"],
+    "answer": "far"
+  },
+  {
+    "id": 133,
+    "hanzi": "运动",
+    "pinyin": "yùndòng",
+    "th": "กีฬา/ออกกำลังกาย",
+    "en": "sport/exercise",
+    "choices": ["walk", "dance", "sport/exercise", "swim"],
+    "answer": "sport/exercise"
+  },
+  {
+    "id": 134,
+    "hanzi": "再",
+    "pinyin": "zài",
+    "th": "อีกครั้ง",
+    "en": "again",
+    "choices": ["again","still", "maybe",  "already"],
+    "answer": "again"
+  },
+  {
+    "id": 135,
+    "hanzi": "早上",
+    "pinyin": "zǎoshang",
+    "th": "ตอนเช้า",
+    "en": "morning",
+    "choices": ["evening", "night", "morning", "noon"],
+    "answer": "morning"
+  },
+  {
+    "id": 136,
+    "hanzi": "丈夫",
+    "pinyin": "zhàngfu",
+    "th": "สามี",
+    "en": "husband",
+    "choices": ["wife", "woman", "man", "husband"],
+    "answer": "husband"
+  },
+  {
+    "id": 137,
+    "hanzi": "找",
+    "pinyin": "zhǎo",
+    "th": "หา",
+    "en": "look for",
+    "choices": ["answer",  "look for","ask", "give"],
+    "answer": "look for"
+  },
+  {
+    "id": 138,
+    "hanzi": "着",
+    "pinyin": "zhe",
+    "th": "กำลัง (ต่อเนื่อง)",
+    "en": "progressive particle",
+    "choices": ["completed action", "degree particle", "experience particle", "progressive particle"],
+    "answer": "progressive particle"
+  },
+  {
+    "id": 139,
+    "hanzi": "真",
+    "pinyin": "zhēn",
+    "th": "จริงๆ",
+    "en": "really",
+    "choices": ["maybe", "really", "already", "although"],
+    "answer": "really"
+  },
+  {
+    "id": 140,
+    "hanzi": "正在",
+    "pinyin": "zhèngzài",
+    "th": "กำลังอยู่ในระหว่าง",
+    "en": "in the middle of (doing)",
+    "choices": ["again", "in the middle of (doing)", "still", "already"],
+    "answer": "in the middle of (doing)"
+  },
+  {
+    "id": 141,
+    "hanzi": "知道",
+    "pinyin": "zhīdào",
+    "th": "รู้",
+    "en": "know",
+    "choices": ["understand", "hear", "know", "learn"],
+    "answer": "know"
+  },
+  {
+    "id": 142,
+    "hanzi": "准备",
+    "pinyin": "zhǔnbèi",
+    "th": "เตรียม",
+    "en": "prepare",
+    "choices": [ "prepare", "start", "finish","plan"],
+    "answer": "prepare"
+  },
+  {
+    "id": 143,
+    "hanzi": "走",
+    "pinyin": "zǒu",
+    "th": "เดิน",
+    "en": "walk",
+    "choices": ["jump", "walk", "dance", "run"],
+    "answer": "walk"
+  },
+  {
+    "id": 144,
+    "hanzi": "最",
+    "pinyin": "zuì",
+    "th": "ที่สุด",
+    "en": "most",
+    "choices": ["very", "too", "more", "most"],
+    "answer": "most"
+  },
+  {
+    "id": 145,
+    "hanzi": "左边",
+    "pinyin": "zuǒbiān",
+    "th": "ด้านซ้าย",
+    "en": "left side",
+    "choices": ["behind", "front", "right side", "left side"],
+    "answer": "left side"
+  },
+  {
+    "id": 146,
+    "hanzi": "白",
+    "pinyin": "bái",
+    "th": "สีขาว",
+    "en": "white",
+    "choices": ["blue", "white", "black", "red"],
+    "answer": "white"
+  },
+  {
+    "id": 147,
+    "hanzi": "百",
+    "pinyin": "bǎi",
+    "th": "ร้อย",
+    "en": "hundred",
+    "choices": ["hundred","zero",  "thousand", "ten"],
+    "answer": "hundred"
+  },
+  {
+    "id": 148,
+    "hanzi": "帮助",
+    "pinyin": "bāngzhù",
+    "th": "ช่วย",
+    "en": "help",
+    "choices": ["give", "wait", "help", "send"],
+    "answer": "help"
+  },
+  {
+    "id": 149,
+    "hanzi": "报纸",
+    "pinyin": "bàozhǐ",
+    "th": "หนังสือพิมพ์",
+    "en": "newspaper",
+    "choices": ["letter", "magazine", "book", "newspaper"],
+    "answer": "newspaper"
+  },
+  {
+    "id": 150,
+    "hanzi": "比",
+    "pinyin": "bǐ",
+    "th": "กว่า",
+    "en": "compare/than",
+    "choices": ["compare/than", "equal", "bigger", "smaller"],
+    "answer": "compare/than"
+  }
+]

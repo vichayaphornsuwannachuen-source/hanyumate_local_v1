@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+  <meta charset="UTF-8" />
+  <title>HSK Vocabulary Quiz</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1>HSK Vocabulary Quiz</h1>
+
+  <div>
+    <label>เลือกระดับ: </label>
+    <select id="level-select">
+      <option value="1">HSK 1</option>
+      <option value="2">HSK 2</option>
+    </select>
+    <button id="start-btn">เริ่มทำควิซ</button>
+  </div>
+
+  <div id="quiz" style="display:none; margin-top:20px;">
+    <p id="progress"></p>
+    <h2 id="hanzi"></h2>
+    <p id="pinyin"></p>
+    <p id="meaning-th"></p>
+
+    <div id="choices"></div>
+    <p id="result"></p>
+    <button id="next-btn" style="display:none;">ข้อต่อไป</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

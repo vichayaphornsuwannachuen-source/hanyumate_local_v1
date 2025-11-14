@@ -1,0 +1,1354 @@
+
+[
+  {
+    "id": 1,
+    "hanzi": "爱",
+    "pinyin": "ài",
+    "th": "รัก",
+    "en": "love",
+    "choices": [ "rice", "love", "cup", "teacher"],
+    "answer": "love"
+  },
+  {
+    "id": 2,
+    "hanzi": "八",
+    "pinyin": "bā",
+    "th": "แปด",
+    "en": "eight",
+    "choices": [ "father", "eat", "eight", "dish"],
+    "answer": "eight"
+  },
+  {
+    "id": 3,
+    "hanzi": "爸爸",
+    "pinyin": "bàba",
+    "th": "พ่อ",
+    "en": "father",
+    "choices": [ "bus", "fruit", "cup", "father"],
+    "answer": "father"
+  },
+  {
+    "id": 4,
+    "hanzi": "杯子",
+    "pinyin": "bēizi",
+    "th": "แก้ว ถ้วย",
+    "en": "cup",
+    "choices": ["cup", "rice", "movie", "Beijing"],
+    "answer": "cup"
+  },
+  {
+    "id": 5,
+    "hanzi": "北京",
+    "pinyin": "Běijīng",
+    "th": "ปักกิ่ง",
+    "en": "Beijing",
+    "choices": [ "read","Beijing", "milk", "bus"],
+    "answer": "Beijing"
+  },
+  {
+    "id": 6,
+    "hanzi": "本",
+    "pinyin": "běn",
+    "th": "เล่ม (ลักษณนามหนังสือ)",
+    "en": "measure word for books",
+    "choices": ["measure word for books", "fruit", "many", "both"],
+    "answer": "measure word for books"
+  },
+  {
+    "id": 7,
+    "hanzi": "不",
+    "pinyin": "bù",
+    "th": "ไม่",
+    "en": "no/not",
+    "choices": [ "eat","no/not", "bag", "airplane"],
+    "answer": "no/not"
+  },
+  {
+    "id": 8,
+    "hanzi": "菜",
+    "pinyin": "cài",
+    "th": "ผัก/อาหาร",
+    "en": "dish/vegetable",
+    "choices": [ "read", "computer","dish/vegetable", "milk"],
+    "answer": "dish/vegetable"
+  },
+  {
+    "id": 9,
+    "hanzi": "茶",
+    "pinyin": "chá",
+    "th": "ชา",
+    "en": "tea",
+    "choices": ["tea", "fruit", "movie", "rice"],
+    "answer": "tea"
+  },
+  {
+    "id": 10,
+    "hanzi": "吃",
+    "pinyin": "chī",
+    "th": "กิน",
+    "en": "eat",
+    "choices": [ "milk","eat", "book", "bag"],
+    "answer": "eat"
+  },
+  {
+    "id": 11,
+    "hanzi": "出租车",
+    "pinyin": "chūzūchē",
+    "th": "แท็กซี่",
+    "en": "taxi",
+    "choices": [ "cup", "fruit", "listen","taxi"],
+    "answer": "taxi"
+  },
+  {
+    "id": 12,
+    "hanzi": "打电话",
+    "pinyin": "dǎ diànhuà",
+    "th": "โทรศัพท์",
+    "en": "make a phone call",
+    "choices": [ "watch TV","make a phone call", "milk", "read"],
+    "answer": "make a phone call"
+  },
+  {
+    "id": 13,
+    "hanzi": "大",
+    "pinyin": "dà",
+    "th": "ใหญ่",
+    "en": "big",
+    "choices": ["big", "small", "teacher", "taxi"],
+    "answer": "big"
+  },
+  {
+    "id": 14,
+    "hanzi": "的",
+    "pinyin": "de",
+    "th": "ของ (คำช่วย)",
+    "en": "possessive particle",
+    "choices": [ "rice", "fruit", "read","possessive particle"],
+    "answer": "possessive particle"
+  },
+  {
+    "id": 15,
+    "hanzi": "点",
+    "pinyin": "diǎn",
+    "th": "โมง/จุด/นิดหน่อย",
+    "en": "o'clock",
+    "choices": ["o'clock", "cup", "movie", "Beijing"],
+    "answer": "o'clock"
+  },
+  {
+    "id": 16,
+    "hanzi": "电脑",
+    "pinyin": "diànnǎo",
+    "th": "คอมพิวเตอร์",
+    "en": "computer",
+    "choices": [ "cup", "TV","computer", "father"],
+    "answer": "computer"
+  },
+  {
+    "id": 17,
+    "hanzi": "电视",
+    "pinyin": "diànshì",
+    "th": "โทรทัศน์",
+    "en": "TV",
+    "choices": [ "book","TV", "movie", "computer"],
+    "answer": "TV"
+  },
+  {
+    "id": 18,
+    "hanzi": "电影",
+    "pinyin": "diànyǐng",
+    "th": "ภาพยนตร์",
+    "en": "movie",
+    "choices": [ "fruit", "eat", "teacher","movie"],
+    "answer": "movie"
+  },
+  {
+    "id": 19,
+    "hanzi": "东西",
+    "pinyin": "dōngxi",
+    "th": "ของ สิ่งของ",
+    "en": "thing",
+    "choices": [ "rice","thing", "cup", "taxi"],
+    "answer": "thing"
+  },
+  {
+    "id": 20,
+    "hanzi": "都",
+    "pinyin": "dōu",
+    "th": "ทั้งหมด",
+    "en": "all/both",
+    "choices": ["all/both", "eat", "fruit", "milk"],
+    "answer": "all/both"
+  },
+  {
+    "id": 21,
+    "hanzi": "读",
+    "pinyin": "dú",
+    "th": "อ่าน",
+    "en": "read",
+    "choices": [ "cup", "all/both","read", "eight"],
+    "answer": "read"
+  },
+  {
+    "id": 22,
+    "hanzi": "对不起",
+    "pinyin": "duìbuqǐ",
+    "th": "ขอโทษ",
+    "en": "sorry",
+    "choices": ["sorry", "teacher", "movie", "fruit"],
+    "answer": "sorry"
+  },
+  {
+    "id": 23,
+    "hanzi": "多",
+    "pinyin": "duō",
+    "th": "มาก",
+    "en": "many/much",
+    "choices": [ "cup", "bus", "milk","many/much"],
+    "answer": "many/much"
+  },
+  {
+    "id": 24,
+    "hanzi": "多少",
+    "pinyin": "duōshao",
+    "th": "เท่าไหร่",
+    "en": "how many/how much",
+    "choices": ["how many/how much", "taxi", "cup", "read"],
+    "answer": "how many/how much"
+  },
+  {
+    "id": 25,
+    "hanzi": "儿子",
+    "pinyin": "érzi",
+    "th": "ลูกชาย",
+    "en": "son",
+    "choices": [ "movie", "milk", "phone","son"],
+    "answer": "son"
+  },
+  {
+    "id": 26,
+    "hanzi": "二",
+    "pinyin": "èr",
+    "th": "สอง",
+    "en": "two",
+    "choices": [ "cup", "two","rice", "thing"],
+    "answer": "two"
+  },
+  {
+    "id": 27,
+    "hanzi": "饭馆",
+    "pinyin": "fànguǎn",
+    "th": "ร้านอาหาร",
+    "en": "restaurant",
+    "choices": [ "Beijing", "milk","restaurant", "fruit"],
+    "answer": "restaurant"
+  },
+  {
+    "id": 28,
+    "hanzi": "飞机",
+    "pinyin": "fēijī",
+    "th": "เครื่องบิน",
+    "en": "airplane",
+    "choices": ["airplane", "cup", "eight", "teacher"],
+    "answer": "airplane"
+  },
+  {
+    "id": 29,
+    "hanzi": "分钟",
+    "pinyin": "fēnzhōng",
+    "th": "นาที",
+    "en": "minute",
+    "choices": [ "rice", "bag", "fruit","minute"],
+    "answer": "minute"
+  },
+  {
+    "id": 30,
+    "hanzi": "高兴",
+    "pinyin": "gāoxìng",
+    "th": "ดีใจ",
+    "en": "happy",
+    "choices": ["happy", "cup", "movie", "read"],
+    "answer": "happy"
+  },
+  {
+    "id": 31,
+    "hanzi": "个",
+    "pinyin": "gè",
+    "th": "อัน (ลักษณนามทั่วไป)",
+    "en": "measure word",
+    "choices": ["measure word", "movie", "son", "teacher"],
+    "answer": "measure word"
+  },
+  {
+    "id": 32,
+    "hanzi": "工作",
+    "pinyin": "gōngzuò",
+    "th": "งาน / ทำงาน",
+    "en": "work",
+    "choices": ["work", "read", "cup", "rice"],
+    "answer": "work"
+  },
+  {
+    "id": 33,
+    "hanzi": "狗",
+    "pinyin": "gǒu",
+    "th": "สุนัข",
+    "en": "dog",
+    "choices": ["dog", "fruit", "taxi", "eat"],
+    "answer": "dog"
+  },
+  {
+    "id": 34,
+    "hanzi": "汉语",
+    "pinyin": "Hànyǔ",
+    "th": "ภาษาจีน",
+    "en": "Chinese language",
+    "choices": ["Chinese language", "milk", "rice", "bus"],
+    "answer": "Chinese language"
+  },
+  {
+    "id": 35,
+    "hanzi": "好",
+    "pinyin": "hǎo",
+    "th": "ดี",
+    "en": "good",
+    "choices": ["good", "eat", "fruit", "cup"],
+    "answer": "good"
+  },
+  {
+    "id": 36,
+    "hanzi": "喝",
+    "pinyin": "hē",
+    "th": "ดื่ม",
+    "en": "drink",
+    "choices": ["drink", "movie", "milk", "rice"],
+    "answer": "drink"
+  },
+  {
+    "id": 37,
+    "hanzi": "和",
+    "pinyin": "hé",
+    "th": "และ",
+    "en": "and",
+    "choices": ["and", "cup", "Beijing", "father"],
+    "answer": "and"
+  },
+  {
+    "id": 38,
+    "hanzi": "很",
+    "pinyin": "hěn",
+    "th": "มาก",
+    "en": "very",
+    "choices": ["very", "read", "rice", "movie"],
+    "answer": "very"
+  },
+  {
+    "id": 39,
+    "hanzi": "后面",
+    "pinyin": "hòumiàn",
+    "th": "ข้างหลัง",
+    "en": "behind",
+    "choices": ["behind", "front", "teacher", "cup"],
+    "answer": "behind"
+  },
+  {
+    "id": 40,
+    "hanzi": "回",
+    "pinyin": "huí",
+    "th": "กลับ",
+    "en": "return",
+    "choices": ["return", "dog", "fruit", "watch TV"],
+    "answer": "return"
+  },
+  {
+    "id": 41,
+    "hanzi": "会",
+    "pinyin": "huì",
+    "th": "สามารถ",
+    "en": "can",
+    "choices": ["can", "eat", "milk", "taxi"],
+    "answer": "can"
+  },
+  {
+    "id": 42,
+    "hanzi": "几",
+    "pinyin": "jǐ",
+    "th": "กี่ / เท่าไหร่",
+    "en": "how many",
+    "choices": ["how many", "cup", "Beijing", "rice"],
+    "answer": "how many"
+  },
+  {
+    "id": 43,
+    "hanzi": "家",
+    "pinyin": "jiā",
+    "th": "บ้าน / ครอบครัว",
+    "en": "home/family",
+    "choices": ["home/family", "teacher", "fruit", "minute"],
+    "answer": "home/family"
+  },
+  {
+    "id": 44,
+    "hanzi": "叫",
+    "pinyin": "jiào",
+    "th": "เรียก / ชื่อว่า",
+    "en": "to be called",
+    "choices": ["to be called", "read", "dog", "cup"],
+    "answer": "to be called"
+  },
+  {
+    "id": 45,
+    "hanzi": "今天",
+    "pinyin": "jīntiān",
+    "th": "วันนี้",
+    "en": "today",
+    "choices": ["today", "movie", "milk", "taxi"],
+    "answer": "today"
+  },
+   {
+    "id": 46,
+    "hanzi": "九",
+    "pinyin": "jiǔ",
+    "th": "เก้า",
+    "en": "nine",
+    "choices": [ "cup", "movie","nine", "dog"],
+    "answer": "nine"
+  },
+  {
+    "id": 47,
+    "hanzi": "开",
+    "pinyin": "kāi",
+    "th": "เปิด / ขับ",
+    "en": "open/drive",
+    "choices": [ "read", "open/drive","cup", "eight"],
+    "answer": "open/drive"
+  },
+  {
+    "id": 48,
+    "hanzi": "看",
+    "pinyin": "kàn",
+    "th": "ดู / มอง",
+    "en": "look/watch",
+    "choices": [ "fruit", "milk", "taxi","look/watch"],
+    "answer": "look/watch"
+  },
+  {
+    "id": 49,
+    "hanzi": "看见",
+    "pinyin": "kànjiàn",
+    "th": "เห็น",
+    "en": "see",
+    "choices": ["see", "eat", "Beijing", "rice"],
+    "answer": "see"
+  },
+  {
+    "id": 50,
+    "hanzi": "块",
+    "pinyin": "kuài",
+    "th": "หยวน (เงิน) / ก้อน",
+    "en": "yuan/piece",
+    "choices": [ "minute","yuan/piece", "bag", "teacher"],
+    "answer": "yuan/piece"
+  },
+  {
+    "id": 51,
+    "hanzi": "来",
+    "pinyin": "lái",
+    "th": "มา",
+    "en": "come",
+    "choices": [ "movie", "drink","come", "dog"],
+    "answer": "come"
+  },
+  {
+    "id": 52,
+    "hanzi": "老师",
+    "pinyin": "lǎoshī",
+    "th": "ครู",
+    "en": "teacher",
+    "choices": ["rice", "cup", "teacher","read"],
+    "answer": "teacher"
+  },
+  {
+    "id": 53,
+    "hanzi": "了",
+    "pinyin": "le",
+    "th": "แล้ว (คำช่วยแสดงการเปลี่ยนแปลง)",
+    "en": "particle (completed action)",
+    "choices": ["particle (completed action)", "fruit", "milk", "big"],
+    "answer": "particle (completed action)"
+  },
+  {
+    "id": 54,
+    "hanzi": "冷",
+    "pinyin": "lěng",
+    "th": "หนาว",
+    "en": "cold",
+    "choices": [ "cup", "Beijing", "cold","eat"],
+    "answer": "cold"
+  },
+  {
+    "id": 55,
+    "hanzi": "里",
+    "pinyin": "lǐ",
+    "th": "ข้างใน",
+    "en": "inside",
+    "choices": [ "taxi", "inside","rice", "minute"],
+    "answer": "inside"
+  },
+  {
+    "id": 56,
+    "hanzi": "六",
+    "pinyin": "liù",
+    "th": "หก",
+    "en": "six",
+    "choices": ["six", "eight", "cup", "dog"],
+    "answer": "six"
+  },
+  {
+    "id": 57,
+    "hanzi": "妈妈",
+    "pinyin": "māma",
+    "th": "แม่",
+    "en": "mother",
+    "choices": [ "movie", "read", "fruit","mother"],
+    "answer": "mother"
+  },
+  {
+    "id": 58,
+    "hanzi": "吗",
+    "pinyin": "ma",
+    "th": "ไหม? (คำช่วยถาม)",
+    "en": "question particle",
+    "choices": ["question particle", "eat", "teacher", "rice"],
+    "answer": "question particle"
+  },
+  {
+    "id": 59,
+    "hanzi": "买",
+    "pinyin": "mǎi",
+    "th": "ซื้อ",
+    "en": "buy",
+    "choices": [ "dog", "cup", "buy","drink"],
+    "answer": "buy"
+  },
+  {
+    "id": 60,
+    "hanzi": "猫",
+    "pinyin": "māo",
+    "th": "แมว",
+    "en": "cat",
+    "choices": [ "taxi", "rice", "fruit","cat"],
+    "answer": "cat"
+  },
+  {
+    "id": 61,
+    "hanzi": "没有",
+    "pinyin": "méiyǒu",
+    "th": "ไม่มี / ไม่ได้",
+    "en": "not have",
+    "choices": [ "cup", "not have","read", "rice"],
+    "answer": "not have"
+  },
+  {
+    "id": 62,
+    "hanzi": "米饭",
+    "pinyin": "mǐfàn",
+    "th": "ข้าวสวย",
+    "en": "rice",
+    "choices": ["rice", "movie", "milk", "dog"],
+    "answer": "rice"
+  },
+  {
+    "id": 63,
+    "hanzi": "名字",
+    "pinyin": "míngzi",
+    "th": "ชื่อ",
+    "en": "name",
+    "choices": [ "fruit", "teacher", "bag","name"],
+    "answer": "name"
+  },
+  {
+    "id": 64,
+    "hanzi": "明天",
+    "pinyin": "míngtiān",
+    "th": "พรุ่งนี้",
+    "en": "tomorrow",
+    "choices": ["today","tomorrow", "cup", "rice"],
+    "answer": "tomorrow"
+  },
+  {
+    "id": 65,
+    "hanzi": "哪",
+    "pinyin": "nǎ",
+    "th": "ไหน",
+    "en": "which",
+    "choices": [ "how", "drink", "Beijing","which"],
+    "answer": "which"
+  },
+  {
+    "id": 66,
+    "hanzi": "哪儿",
+    "pinyin": "nǎr",
+    "th": "ที่ไหน",
+    "en": "where",
+    "choices": [ "today", "cup","where", "teacher"],
+    "answer": "where"
+  },
+  {
+    "id": 67,
+    "hanzi": "那",
+    "pinyin": "nà",
+    "th": "นั่น",
+    "en": "that",
+    "choices": ["that", "this", "rice", "drink"],
+    "answer": "that"
+  },
+  {
+    "id": 68,
+    "hanzi": "呢",
+    "pinyin": "ne",
+    "th": "ล่ะ (คำช่วย)",
+    "en": "particle (question)",
+    "choices": [ "dog", "drink", "happy","particle (question)"],
+    "answer": "particle (question)"
+  },
+  {
+    "id": 69,
+    "hanzi": "能",
+    "pinyin": "néng",
+    "th": "สามารถ / ได้",
+    "en": "can/able to",
+    "choices": ["can/able to", "fruit", "buy", "rice"],
+    "answer": "can/able to"
+  },
+  {
+    "id": 70,
+    "hanzi": "你",
+    "pinyin": "nǐ",
+    "th": "คุณ",
+    "en": "you",
+    "choices": [ "cup","you", "teacher", "eight"],
+    "answer": "you"
+  },
+  {
+    "id": 71,
+    "hanzi": "年",
+    "pinyin": "nián",
+    "th": "ปี",
+    "en": "year",
+    "choices": ["year", "minute", "taxi", "milk"],
+    "answer": "year"
+  },
+  {
+    "id": 72,
+    "hanzi": "女儿",
+    "pinyin": "nǚ’ér",
+    "th": "ลูกสาว",
+    "en": "daughter",
+    "choices": [ "fruit", "rice", "teacher","daughter"],
+    "answer": "daughter"
+  },
+  {
+    "id": 73,
+    "hanzi": "朋友",
+    "pinyin": "péngyou",
+    "th": "เพื่อน",
+    "en": "friend",
+    "choices": [ "dog","friend", "school", "cup"],
+    "answer": "friend"
+  },
+  {
+    "id": 74,
+    "hanzi": "漂亮",
+    "pinyin": "piàoliang",
+    "th": "สวย",
+    "en": "beautiful",
+    "choices": [ "rice", "movie","beautiful", "fruit"],
+    "answer": "beautiful"
+  },
+  {
+    "id": 75,
+    "hanzi": "苹果",
+    "pinyin": "píngguǒ",
+    "th": "แอปเปิ้ล",
+    "en": "apple",
+    "choices": [ "cup", "apple","milk", "dog"],
+    "answer": "apple"
+  },
+  {
+    "id": 76,
+    "hanzi": "七",
+    "pinyin": "qī",
+    "th": "เจ็ด",
+    "en": "seven",
+    "choices": [ "two", "cup","seven", "fruit"],
+    "answer": "seven"
+  },
+  {
+    "id": 77,
+    "hanzi": "钱",
+    "pinyin": "qián",
+    "th": "เงิน",
+    "en": "money",
+    "choices": [ "milk","money", "read", "apple"],
+    "answer": "money"
+  },
+  {
+    "id": 78,
+    "hanzi": "前面",
+    "pinyin": "qiánmiàn",
+    "th": "ข้างหน้า",
+    "en": "front",
+    "choices": [ "behind", "teacher","front", "son"],
+    "answer": "front"
+  },
+  {
+    "id": 79,
+    "hanzi": "请",
+    "pinyin": "qǐng",
+    "th": "กรุณา / เชิญ",
+    "en": "please",
+    "choices": ["please", "eat", "drink", "movie"],
+    "answer": "please"
+  },
+  {
+    "id": 80,
+    "hanzi": "去",
+    "pinyin": "qù",
+    "th": "ไป",
+    "en": "go",
+    "choices": [ "read", "go","cup", "milk"],
+    "answer": "go"
+  },
+  {
+    "id": 81,
+    "hanzi": "热",
+    "pinyin": "rè",
+    "th": "ร้อน",
+    "en": "hot",
+    "choices": ["hot", "cold", "rice", "cup"],
+    "answer": "hot"
+  },
+  {
+    "id": 82,
+    "hanzi": "人",
+    "pinyin": "rén",
+    "th": "คน",
+    "en": "person",
+    "choices": ["dog", "teacher", "rice","person"],
+    "answer": "person"
+  },
+  {
+    "id": 83,
+    "hanzi": "认识",
+    "pinyin": "rènshi",
+    "th": "รู้จัก",
+    "en": "know/recognize",
+    "choices": ["know/recognize", "read", "fruit", "cup"],
+    "answer": "know/recognize"
+  },
+  {
+    "id": 84,
+    "hanzi": "三",
+    "pinyin": "sān",
+    "th": "สาม",
+    "en": "three",
+    "choices": [ "eight", "rice", "three","milk"],
+    "answer": "three"
+  },
+  {
+    "id": 85,
+    "hanzi": "商店",
+    "pinyin": "shāngdiàn",
+    "th": "ร้านค้า",
+    "en": "shop",
+    "choices": [ "school","shop", "drink", "fruit"],
+    "answer": "shop"
+  },
+  {
+    "id": 86,
+    "hanzi": "上",
+    "pinyin": "shàng",
+    "th": "ขึ้น / บน",
+    "en": "up/on",
+    "choices": [ "under", "behind", "front","up/on"],
+    "answer": "up/on"
+  },
+  {
+    "id": 87,
+    "hanzi": "上午",
+    "pinyin": "shàngwǔ",
+    "th": "ช่วงสาย (9–12 น.)",
+    "en": "morning (late morning)",
+    "choices": ["morning (late morning)", "night", "afternoon", "evening"],
+    "answer": "morning (late morning)"
+  },
+  {
+    "id": 88,
+    "hanzi": "少",
+    "pinyin": "shǎo",
+    "th": "น้อย",
+    "en": "few/less",
+    "choices": [ "many", "few/less","big", "cold"],
+    "answer": "few/less"
+  },
+  {
+    "id": 89,
+    "hanzi": "谁",
+    "pinyin": "shéi/shuí",
+    "th": "ใคร",
+    "en": "who",
+    "choices": [ "which", "where", "when","who"],
+    "answer": "who"
+  },
+  {
+    "id": 90,
+    "hanzi": "什么",
+    "pinyin": "shénme",
+    "th": "อะไร",
+    "en": "what",
+    "choices": [ "how", "when", "where","what"],
+    "answer": "what"
+  },
+  {
+    "id": 91,
+    "hanzi": "时候",
+    "pinyin": "shíhou",
+    "th": "เวลา / ตอน",
+    "en": "time/moment",
+    "choices": ["happy", "apple", "time/moment", "drink"],
+    "answer": "time/moment"
+  },
+  {
+    "id": 92,
+    "hanzi": "是",
+    "pinyin": "shì",
+    "th": "เป็น / คือ",
+    "en": "to be",
+    "choices": ["to be", "read", "big", "fruit"],
+    "answer": "to be"
+  },
+  {
+    "id": 93,
+    "hanzi": "书",
+    "pinyin": "shū",
+    "th": "หนังสือ",
+    "en": "book",
+    "choices": ["cup", "teacher", "dog", "book"],
+    "answer": "book"
+  },
+  {
+    "id": 94,
+    "hanzi": "水",
+    "pinyin": "shuǐ",
+    "th": "น้ำ",
+    "en": "water",
+    "choices": ["milk", "water", "rice", "look/watch"],
+    "answer": "water"
+  },
+  {
+    "id": 95,
+    "hanzi": "水果",
+    "pinyin": "shuǐguǒ",
+    "th": "ผลไม้",
+    "en": "fruit",
+    "choices": ["behind", "fruit", "teacher", "cat"],
+    "answer": "fruit"
+  },
+  {
+    "id": 96,
+    "hanzi": "睡觉",
+    "pinyin": "shuìjiào",
+    "th": "นอน",
+    "en": "sleep",
+    "choices": ["apple", "many", "sleep", "return"],
+    "answer": "sleep"
+  },
+  {
+    "id": 97,
+    "hanzi": "说话",
+    "pinyin": "shuōhuà",
+    "th": "พูดคุย",
+    "en": "speak/talk",
+    "choices": ["speak/talk", "look/watch", "buy", "cat"],
+    "answer": "speak/talk"
+  },
+  {
+    "id": 98,
+    "hanzi": "四",
+    "pinyin": "sì",
+    "th": "สี่",
+    "en": "four",
+    "choices": ["eight", "dog", "rice", "four"],
+    "answer": "four"
+  },
+  {
+    "id": 99,
+    "hanzi": "岁",
+    "pinyin": "suì",
+    "th": "อายุ (ปี)",
+    "en": "years old",
+    "choices": ["go", "years old", "behind", "cup"],
+    "answer": "years old"
+  },
+  {
+    "id": 100,
+    "hanzi": "他",
+    "pinyin": "tā",
+    "th": "เขา (ผู้ชาย)",
+    "en": "he/him",
+    "choices": ["apple", "dog", "he/him", "sleep"],
+    "answer": "he/him"
+  },
+  {
+    "id": 101,
+    "hanzi": "她",
+    "pinyin": "tā",
+    "th": "เธอ / ผู้หญิง",
+    "en": "she/her",
+    "choices": ["rice", "drink", "teacher", "she/her"],
+    "answer": "she/her"
+  },
+  {
+    "id": 102,
+    "hanzi": "太",
+    "pinyin": "tài",
+    "th": "เกินไป / มาก",
+    "en": "too/very",
+    "choices": ["too/very", "big", "cat", "read"],
+    "answer": "too/very"
+  },
+  {
+    "id": 103,
+    "hanzi": "天气",
+    "pinyin": "tiānqì",
+    "th": "สภาพอากาศ",
+    "en": "weather",
+    "choices": ["water", "weather", "shop", "rice"],
+    "answer": "weather"
+  },
+  {
+    "id": 104,
+    "hanzi": "听",
+    "pinyin": "tīng",
+    "th": "ฟัง",
+    "en": "listen",
+    "choices": ["cup", "buy", "listen", "cat"],
+    "answer": "listen"
+  },
+  {
+    "id": 105,
+    "hanzi": "同学",
+    "pinyin": "tóngxué",
+    "th": "เพื่อนร่วมชั้น",
+    "en": "classmate",
+    "choices": ["teacher", "classmate", "apple", "dog"],
+    "answer": "classmate"
+  },
+  {
+    "id": 106,
+    "hanzi": "我们",
+    "pinyin": "wǒmen",
+    "th": "พวกเรา",
+    "en": "we/us",
+    "choices": ["dog", "we/us", "drink", "teacher"],
+    "answer": "we/us"
+  },
+  {
+    "id": 107,
+    "hanzi": "你们",
+    "pinyin": "nǐmen",
+    "th": "พวกคุณ",
+    "en": "you (plural)",
+    "choices": ["apple", "sleep", "you (plural)", "milk"],
+    "answer": "you (plural)"
+  },
+  {
+    "id": 108,
+    "hanzi": "他们",
+    "pinyin": "tāmen",
+    "th": "พวกเขา (ผู้ชายหรือรวม)",
+    "en": "they/them",
+    "choices": ["drink", "fruit", "they/them", "cup"],
+    "answer": "they/them"
+  },
+  {
+    "id": 109,
+    "hanzi": "她们",
+    "pinyin": "tāmen",
+    "th": "พวกเธอ (ผู้หญิง)",
+    "en": "they/them (female)",
+    "choices": ["they/them (female)", "teacher", "cat", "big"],
+    "answer": "they/them (female)"
+  },
+  {
+    "id": 110,
+    "hanzi": "喂",
+    "pinyin": "wèi",
+    "th": "ฮัลโหล",
+    "en": "hello (on phone)",
+    "choices": ["rice", "hello (on phone)", "go", "front"],
+    "answer": "hello (on phone)"
+  },
+  {
+    "id": 111,
+    "hanzi": "午饭",
+    "pinyin": "wǔfàn",
+    "th": "อาหารกลางวัน",
+    "en": "lunch",
+    "choices": ["lunch", "cat", "sleep", "behind"],
+    "answer": "lunch"
+  },
+  {
+    "id": 112,
+    "hanzi": "下午",
+    "pinyin": "xiàwǔ",
+    "th": "ตอนบ่าย",
+    "en": "afternoon",
+    "choices": ["cup", "afternoon", "teacher", "water"],
+    "answer": "afternoon"
+  },
+  {
+    "id": 113,
+    "hanzi": "下雨",
+    "pinyin": "xià yǔ",
+    "th": "ฝนตก",
+    "en": "rain",
+    "choices": ["milk", "rain", "read", "cat"],
+    "answer": "rain"
+  },
+  {
+    "id": 114,
+    "hanzi": "先生",
+    "pinyin": "xiānsheng",
+    "th": "คุณผู้ชาย / มิสเตอร์",
+    "en": "Mr./sir",
+    "choices": ["dog", "Mr./sir", "cup", "friend"],
+    "answer": "Mr./sir"
+  },
+  {
+    "id": 115,
+    "hanzi": "现在",
+    "pinyin": "xiànzài",
+    "th": "ตอนนี้",
+    "en": "now",
+    "choices": ["today", "now", "fruit", "rice"],
+    "answer": "now"
+  },
+  {
+    "id": 116,
+    "hanzi": "想",
+    "pinyin": "xiǎng",
+    "th": "อยาก / คิดถึง",
+    "en": "want/miss",
+    "choices": ["go", "want/miss", "teacher", "apple"],
+    "answer": "want/miss"
+  },
+  {
+    "id": 117,
+    "hanzi": "小",
+    "pinyin": "xiǎo",
+    "th": "เล็ก",
+    "en": "small",
+    "choices": ["cat", "small", "big", "cup"],
+    "answer": "small"
+  },
+  {
+    "id": 118,
+    "hanzi": "小姐",
+    "pinyin": "xiǎojiě",
+    "th": "คุณผู้หญิง / สุภาพสตรี",
+    "en": "Miss",
+    "choices": ["Miss", "sleep", "bag", "drink"],
+    "answer": "Miss"
+  },
+  {
+    "id": 119,
+    "hanzi": "些",
+    "pinyin": "xiē",
+    "th": "บาง / เล็กน้อย",
+    "en": "some",
+    "choices": ["cat", "some", "cup", "shop"],
+    "answer": "some"
+  },
+  {
+    "id": 120,
+    "hanzi": "写",
+    "pinyin": "xiě",
+    "th": "เขียน",
+    "en": "write",
+    "choices": ["drink", "write", "sleep", "fruit"],
+    "answer": "write"
+  },
+  {
+    "id": 121,
+    "hanzi": "谢谢",
+    "pinyin": "xièxie",
+    "th": "ขอบคุณ",
+    "en": "thank you",
+    "choices": ["fruit", "thank you", "rice", "sleep"],
+    "answer": "thank you"
+  },
+  {
+    "id": 122,
+    "hanzi": "星期",
+    "pinyin": "xīngqī",
+    "th": "สัปดาห์",
+    "en": "week",
+    "choices": ["week", "buy", "apple", "cup"],
+    "answer": "week"
+  },
+  {
+    "id": 123,
+    "hanzi": "学生",
+    "pinyin": "xuésheng",
+    "th": "นักเรียน",
+    "en": "student",
+    "choices": ["teacher", "student", "cat", "milk"],
+    "answer": "student"
+  },
+  {
+    "id": 124,
+    "hanzi": "学习",
+    "pinyin": "xuéxí",
+    "th": "เรียน",
+    "en": "study",
+    "choices": ["dog", "study", "drink", "rice"],
+    "answer": "study"
+  },
+  {
+    "id": 125,
+    "hanzi": "学校",
+    "pinyin": "xuéxiào",
+    "th": "โรงเรียน",
+    "en": "school",
+    "choices": ["cup", "movie", "school", "bag"],
+    "answer": "school"
+  },
+  {
+    "id": 126,
+    "hanzi": "一",
+    "pinyin": "yī",
+    "th": "หนึ่ง",
+    "en": "one",
+    "choices": ["dog", "one", "fruit", "teacher"],
+    "answer": "one"
+  },
+  {
+    "id": 127,
+    "hanzi": "衣服",
+    "pinyin": "yīfu",
+    "th": "เสื้อผ้า",
+    "en": "clothes",
+    "choices": ["clothes", "read", "rice", "cup"],
+    "answer": "clothes"
+  },
+  {
+    "id": 128,
+    "hanzi": "医生",
+    "pinyin": "yīshēng",
+    "th": "หมอ",
+    "en": "doctor",
+    "choices": ["cat", "doctor", "bag", "go"],
+    "answer": "doctor"
+  },
+  {
+    "id": 129,
+    "hanzi": "医院",
+    "pinyin": "yīyuàn",
+    "th": "โรงพยาบาล",
+    "en": "hospital",
+    "choices": ["hospital", "front", "movie", "milk"],
+    "answer": "hospital"
+  },
+  {
+    "id": 130,
+    "hanzi": "椅子",
+    "pinyin": "yǐzi",
+    "th": "เก้าอี้",
+    "en": "chair",
+    "choices": ["apple", "chair", "sleep", "drink"],
+    "answer": "chair"
+  },
+  {
+    "id": 131,
+    "hanzi": "有",
+    "pinyin": "yǒu",
+    "th": "มี",
+    "en": "have",
+    "choices": ["have", "cat", "fruit", "look/watch"],
+    "answer": "have"
+  },
+  {
+    "id": 132,
+    "hanzi": "月",
+    "pinyin": "yuè",
+    "th": "เดือน",
+    "en": "month",
+    "choices": ["dog", "drink", "month", "milk"],
+    "answer": "month"
+  },
+  {
+    "id": 133,
+    "hanzi": "再见",
+    "pinyin": "zàijiàn",
+    "th": "ลาก่อน",
+    "en": "goodbye",
+    "choices": ["sleep", "cup", "goodbye", "bus"],
+    "answer": "goodbye"
+  },
+  {
+    "id": 134,
+    "hanzi": "在",
+    "pinyin": "zài",
+    "th": "อยู่ที่ / กำลัง",
+    "en": "be located / in the process of",
+    "choices": ["be located / in the process of", "fruit", "cat", "read"],
+    "answer": "be located / in the process of"
+  },
+  {
+    "id": 135,
+    "hanzi": "怎么",
+    "pinyin": "zěnme",
+    "th": "อย่างไร",
+    "en": "how",
+    "choices": ["drink", "how", "rice", "big"],
+    "answer": "how"
+  },
+  {
+    "id": 136,
+    "hanzi": "怎么样",
+    "pinyin": "zěnmeyàng",
+    "th": "เป็นอย่างไร",
+    "en": "how is it",
+    "choices": ["fruit", "how is it", "buy", "teacher"],
+    "answer": "how is it"
+  },
+  {
+    "id": 137,
+    "hanzi": "这",
+    "pinyin": "zhè",
+    "th": "นี่ / นี้",
+    "en": "this",
+    "choices": ["cat", "read", "this", "rice"],
+    "answer": "this"
+  },
+  {
+    "id": 138,
+    "hanzi": "中国",
+    "pinyin": "Zhōngguó",
+    "th": "ประเทศจีน",
+    "en": "China",
+    "choices": ["China", "sleep", "milk", "bag"],
+    "answer": "China"
+  },
+  {
+    "id": 139,
+    "hanzi": "中午",
+    "pinyin": "zhōngwǔ",
+    "th": "กลางวัน",
+    "en": "noon",
+    "choices": ["cup", "noon", "cat", "buy"],
+    "answer": "noon"
+  },
+  {
+    "id": 140,
+    "hanzi": "住",
+    "pinyin": "zhù",
+    "th": "อาศัยอยู่",
+    "en": "live/reside",
+    "choices": ["live/reside", "fruit", "return", "water"],
+    "answer": "live/reside"
+  },
+  {
+    "id": 141,
+    "hanzi": "桌子",
+    "pinyin": "zhuōzi",
+    "th": "โต๊ะ",
+    "en": "table",
+    "choices": ["rice", "table", "teacher", "front"],
+    "answer": "table"
+  },
+  {
+    "id": 142,
+    "hanzi": "字",
+    "pinyin": "zì",
+    "th": "ตัวอักษร",
+    "en": "character",
+    "choices": ["character", "milk", "cup", "movie"],
+    "answer": "character"
+  },
+  {
+    "id": 143,
+    "hanzi": "昨天",
+    "pinyin": "zuótiān",
+    "th": "เมื่อวาน",
+    "en": "yesterday",
+    "choices": ["cat", "yesterday", "fruit", "go"],
+    "answer": "yesterday"
+  },
+  {
+    "id": 144,
+    "hanzi": "做",
+    "pinyin": "zuò",
+    "th": "ทำ",
+    "en": "do/make",
+    "choices": ["do/make", "read", "sleep", "rice"],
+    "answer": "do/make"
+  },
+  {
+    "id": 145,
+    "hanzi": "坐",
+    "pinyin": "zuò",
+    "th": "นั่ง",
+    "en": "sit",
+    "choices": ["drink", "sit", "cup", "milk"],
+    "answer": "sit"
+  },
+  {
+    "id": 146,
+    "hanzi": "打球",
+    "pinyin": "dǎqiú",
+    "th": "ตีลูกบอล / เล่นกีฬา",
+    "en": "play ball",
+    "choices": ["buy", "cat", "play ball", "big"],
+    "answer": "play ball"
+  },
+  {
+    "id": 147,
+    "hanzi": "医生",
+    "pinyin": "yīshēng",
+    "th": "หมอ",
+    "en": "doctor",
+    "choices": ["chair", "dog", "doctor", "milk"],
+    "answer": "doctor"
+  },
+  {
+    "id": 148,
+    "hanzi": "上午",
+    "pinyin": "shàngwǔ",
+    "th": "ช่วงสาย",
+    "en": "late morning",
+    "choices": ["late morning", "return", "rice", "fruit"],
+    "answer": "late morning"
+  },
+  {
+    "id": 149,
+    "hanzi": "漂亮",
+    "pinyin": "piàoliang",
+    "th": "สวย",
+    "en": "beautiful",
+    "choices": ["drink", "Beautiful", "teacher", "beautiful"],
+    "answer": "beautiful"
+  },
+  {
+    "id": 150,
+    "hanzi": "欢迎",
+    "pinyin": "huānyíng",
+    "th": "ยินดีต้อนรับ",
+    "en": "welcome",
+    "choices": ["welcome", "cat", "cup", "read"],
+    "answer": "welcome"
+  }
+]
+
